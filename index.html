@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102c5b">
+  <title>دستیار هوشمند دانشکده</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style55.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">✺</div>
+        <div>
+          <strong>دانشگاه شهید چمران اهواز</strong>
+          <span>دانشکده علوم ریاضی و کامپیوتر</span>
+        </div>
+      </div>
+      <nav class="top-links" aria-label="لینک‌های اصلی">
+        <!-- <a href="#help">راهنما <span>⌘</span></a> -->
+        <!-- <a href="#about">درباره پروژه <span>ⓘ</span></a> -->
+            <button class="theme-toggle" id="themeToggle" type="button"
+            aria-label="تغییر حالت نمایش" title="تغییر تم" aria-pressed="false">
+              <span id="themeIcon">☾</span>
+            </button>
+        <button class="language-switch" id="languageBtn" type="button">FA<span>EN</span></button>
+
+      </nav>
+      <button class="mobile-menu" id="mobileMenu" aria-label="باز کردن منو">☰</button>
+    </header>
+
+    <main class="layout">
+      <aside class="sidebar" id="sidebar">
+        <div class="assistant-profile">
+          <div class="bot-orbit"><div class="bot-face">◡</div><span class="bot-cap">◆</span></div>
+          <h2>دستیار هوشمند<br>دانشکده</h2>
+          <p>پاسخ‌گوی پرسش‌های شما درباره دانشکده و دانشگاه</p>
+        </div>
+        <div class="side-separator"></div>
+        <nav class="side-nav" aria-label="منوی کناری">
+          <a class="nav-item active" href="#home"><span class="nav-icon">⌂</span> صفحه اصلی</a>
+          <button class="nav-item" id="historyBtn"><span class="nav-icon">◷</span> تاریخچه گفتگوها</button>
+          <button class="nav-item" type="button" id="helpSidebarItem"><span class="nav-icon">▤</span> راهنما</button>
+          <a class="nav-item" href="#about"><span class="nav-icon">ⓘ</span> درباره پروژه</a>
+        </nav>
+        <div class="sidebar-bottom">
+          <span class="pulse"></span>
+          سامانه آماده پاسخ‌گویی است
+        </div>
+      </aside>
+
+      <section class="main-content" id="home">
+        <section class="hero">
+          <div class="hero-copy">
+            <span class="eyebrow">دستیار هوشمند دانشکده</span>
+            <h1>پاسخ پرسش‌های دانشگاهی،<br><em>سریع‌تر و هوشمندتر</em></h1>
+            <p>برای دسترسی به آیین‌نامه‌ها، تقویم آموزشی و اطلاعات دانشکده سؤال خود را بپرسید</p>
+            <div class="hero-tags"><span>پاسخ‌گویی هوشمند</span><span>منابع معتبر</span><span>همیشه در دسترس</span></div>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="math math-one">∑</div><div class="math math-two">f(x)</div>
+            <div class="campus-building"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+            <div class="hero-glow"></div>
+          </div>
+        </section>
+
+
+<!-- Quick Access Dashboard -->
+<section class="quick-dashboard" id="quickDashboard">
+
+  <div class="dashboard-heading">
+    <div>
+      <span class="eyebrow">خدمات دانشکده</span>
+      <h2>چطور می‌توانم کمکتان کنم؟</h2>
+      <p>برای دسترسی سریع، یکی از موضوعات زیر را انتخاب کنید</p>
+    </div>
+  </div>
+
+  <div class="quick-cards">
+
+    <button class="quick-card" data-question="تقویم آموزشی این ترم چیست؟">
+      <span class="quick-icon">▦</span>
+      <strong>تقویم آموزشی</strong>
+      <small>تاریخ‌های مهم ترم</small>
+    </button>
+
+    <button class="quick-card" data-question="شرایط و قوانین انتخاب واحد چیست؟">
+      <span class="quick-icon">♟</span>
+      <strong>انتخاب واحد</strong>
+      <small>قوانین و راهنمای انتخاب واحد</small>
+    </button>
+
+    <button class="quick-card" data-question="آیین‌نامه‌های آموزشی دانشکده را معرفی کن.">
+      <span class="quick-icon">▤</span>
+      <strong>آیین‌نامه‌ها</strong>
+      <small>قوانین و مقررات آموزشی</small>
+    </button>
+
+    <button class="quick-card" data-question="آخرین اطلاعیه‌های دانشکده چیست؟">
+      <span class="quick-icon">◖</span>
+      <strong>اطلاعیه‌ها</strong>
+      <small>اخبار و اطلاعیه‌های دانشکده</small>
+    </button>
+
+    <button class="quick-card" data-question="اطلاعات استادان دانشکده را می‌خواهم.">
+      <span class="quick-icon">♙</span>
+      <strong>معرفی استادان</strong>
+      <small>اطلاعات اعضای هیئت علمی</small>
+    </button>
+
+    <button class="quick-card" data-question="راه‌های ارتباط با بخش آموزش دانشکده چیست؟">
+      <span class="quick-icon">☎</span>
+      <strong>ارتباط با دانشکده</strong>
+      <small>راه‌های ارتباط و پشتیبانی</small>
+    </button>
+
+  </div>
+</section>
+
+<!-- FAQ Section -->
+<section class="faq-section" id="faq">
+  <div class="faq-heading">
+    <span class="eyebrow">پرسش‌های متداول</span>
+    <h2>سؤالات پرتکرار دانشجویان</h2>
+  </div>
+
+  <details class="faq-item">
+    <summary>تقویم آموزشی را از کجا پیدا کنم؟</summary>
+    <p>می‌توانید از دستیار بخواهید تقویم آموزشی را برای شما پیدا کند. اطلاعات باید به اسناد رسمی دانشکده متصل شوند.</p>
+  </details>
+
+  <details class="faq-item">
+    <summary>چگونه از اطلاعیه‌های جدید مطلع شوم؟</summary>
+    <p>از بخش اطلاعیه‌ها یا دستیار هوشمند برای جست‌وجوی اطلاعیه‌های منتشرشده استفاده کنید.</p>
+  </details>
+
+  <details class="faq-item">
+    <summary>آیا می‌توانم درباره آیین‌نامه‌ها سؤال بپرسم؟</summary>
+    <p>بله، پس از اتصال سامانه به اسناد آیین‌نامه‌ها، می‌توانید درباره مفاد آن‌ها سؤال کنید.</p>
+  </details>
+
+  <details class="faq-item">
+    <summary>آیا دستیار به زبان انگلیسی هم پاسخ می‌دهد؟</summary>
+    <p>رابط کاربری از زبان فارسی و انگلیسی پشتیبانی می‌کند. پاسخ انگلیسی نیز باید در سرویس بک‌اند پشتیبانی شود.</p>
+  </details>
+</section>
+
+
+        <section class="chat-panel" aria-label="گفتگو با دستیار">
+          <div class="chat-toolbar">
+            <div class="status"><span class="pulse"></span><strong>آنلاین</strong><span>•</span> آماده پاسخ‌گویی</div>
+            <button class="new-chat" id="newChatBtn"><span>⟳</span> شروع گفتگوی جدید</button>
+          </div>
+
+          <div class="chat-content" id="chatContent" aria-live="polite">
+            <div class="welcome-row">
+              <div class="welcome-bot"><span>◡</span><small>✦</small></div>
+              <div class="welcome-message">
+                <h2>سلام!</h2>
+                <strong>به دستیار هوشمند دانشکده خوش آمدید.</strong>
+                <p>برای دریافت پاسخ، سؤال خود را در کادر زیر بنویسید یا از پیشنهادهای زیر استفاده کنید.</p>
+              </div>
+            </div>
+
+            <div class="suggestions" id="suggestions">
+              <button class="suggestion" data-question="تقویم آموزشی این ترم چیست؟"><span class="suggestion-icon">▦</span><span>تقویم آموزشی این ترم چیست؟</span></button>
+              <button class="suggestion" data-question="شرایط انتخاب واحد چیست؟"><span class="suggestion-icon">♟</span><span>شرایط انتخاب واحد چیست؟</span></button>
+              <button class="suggestion" data-question="آیین‌نامه آموزشی را از کجا پیدا کنم؟"><span class="suggestion-icon">▤</span><span>آیین‌نامه آموزشی را از کجا پیدا کنم؟</span></button>
+              <button class="suggestion" data-question="آخرین اطلاعیه‌های دانشکده چیست؟"><span class="suggestion-icon">◖</span><span>آخرین اطلاعیه‌های دانشکده چیست؟</span></button>
+            </div>
+          </div>
+
+          <form class="composer" id="chatForm">
+            <button class="attach-btn" type="button" id="attachBtn" aria-label="افزودن فایل" title="افزودن فایل">📎</button>
+            <input id="questionInput" type="text" autocomplete="off" placeholder="سؤال خود را اینجا بنویسید..." aria-label="متن سؤال">
+            <button class="send-btn" type="submit" aria-label="ارسال سؤال">➤</button>
+          </form>
+          <input type="file" id="fileInput" hidden>
+          <p class="disclaimer">پاسخ‌های دستیار را با منابع و اطلاعیه‌های رسمی تطبیق دهید.</p>
+        </section>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>دانشکده علوم ریاضی و کامپیوتر <b> | </b> دانشگاه شهید چمران اهواز</span>
+      <span>با همکاری دانشکده علوم ریاضی و کامپیوتر <b class="heart">♡</b></span>
+    </footer>
+  </div>
+  <div class="about-modal" id="aboutModal" aria-hidden="true">
+  <div class="about-modal-overlay" id="aboutOverlay"></div>
+  <div class="about-modal-content"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="aboutTitle">
+    <button class="about-close" id="aboutClose"
+            type="button" aria-label="بستن">
+      &times;
+    </button>
+    <div class="about-heading">
+      <span class="eyebrow" id="aboutEyebrow">معرفی سامانه</span>
+      <h2 id="aboutTitle">درباره پروژه</h2>
+      <p id="aboutDescription">
+        دستیار هوشمند دانشکده، سامانه‌ای برای دسترسی سریع‌تر
+        و آسان‌تر به اطلاعات آموزشی و دانشگاهی است.
+      </p>
+    </div>
+    <div class="about-cards">
+      <article class="about-card">
+        <span class="about-icon">✦</span>
+        <h3 id="aboutCard1Title">هدف پروژه</h3>
+        <p id="aboutCard1Text">
+          فراهم کردن بستری هوشمند برای پاسخ‌گویی به پرسش‌های
+          دانشجویان و دسترسی آسان به اطلاعات دانشگاهی.
+        </p>
+      </article>
+      <article class="about-card">
+        <span class="about-icon">▤</span>
+        <h3 id="aboutCard2Title">امکانات سامانه</h3>
+        <p id="aboutCard2Text">
+          پاسخ‌گویی به سؤالات، دسترسی به آیین‌نامه‌ها،
+          تقویم آموزشی و اطلاعیه‌های دانشکده.
+        </p>
+      </article>
+      <article class="about-card">
+        <span class="about-icon">⌘</span>
+        <h3 id="aboutCard3Title">فناوری پروژه</h3>
+        <p id="aboutCard3Text">
+          طراحی رابط کاربری با HTML و CSS و پیاده‌سازی
+          تعاملات با JavaScript و قابلیت اتصال به RAG.
+        </p>
+      </article>
+    </div>
+    <div class="about-footer" id="aboutFooter">
+      این پروژه با هدف بهبود تجربه دسترسی به اطلاعات آموزشی
+      در دانشکده علوم ریاضی و کامپیوتر دانشگاه شهید چمران اهواز طراحی شده است.
+    </div>
+  </div>
+</div>
+  <div class="history-modal" id="historyModal" aria-hidden="true">
+    <div class="history-overlay" id="historyOverlay"></div>
+    <div class="history-content" role="dialog" aria-modal="true">
+      <button class="history-close" id="historyClose">×</button>
+      <h2>تاریخچه گفتگوها</h2>
+      <p>گفتگوهای ذخیره‌شده شما</p>
+      <div id="historyList"></div>
+    </div>
+  </div>
+  <!-- Help Modal -->
+<div class="help-modal-overlay" id="helpModal" aria-hidden="true">
+  <div class="help-modal" role="dialog" aria-modal="true" aria-labelledby="helpModalTitle">
+
+    <button class="help-close" id="closeHelpModal" type="button" aria-label="بستن">
+      &times;
+    </button>
+
+    <div class="help-modal-header">
+      <div class="help-icon">?</div>
+      <h2 id="helpModalTitle">راهنمای استفاده</h2>
+      <p>به دستیار هوشمند دانشگاه خوش آمدید!</p>
+    </div>
+
+    <div class="help-modal-content">
+
+      <div class="help-item">
+        <span class="help-number">01</span>
+        <div>
+          <h3>شروع گفتگو</h3>
+          <p>
+            برای شروع، سؤال یا درخواست خود را در کادر گفتگو وارد کنید
+            تا دستیار هوشمند به شما پاسخ دهد.
+          </p>
+        </div>
+      </div>
+
+      <div class="help-item">
+        <span class="help-number">02</span>
+        <div>
+          <h3>استفاده از امکانات</h3>
+          <p>
+            می‌توانید برای دریافت توضیحات، کمک درسی،
+            ایده‌پردازی و پاسخ به پرسش‌های دانشگاهی از دستیار استفاده کنید.
+          </p>
+        </div>
+      </div>
+
+      <div class="help-item">
+        <span class="help-number">03</span>
+        <div>
+          <h3>تغییر زبان</h3>
+          <p>
+            از قسمت تغییر زبان می‌توانید زبان رابط کاربری را
+            بین فارسی و انگلیسی تغییر دهید.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="help-contact">
+      <div>
+        <h3>سؤال یا پیشنهاد بیشتری دارید؟</h3>
+        <p>برای اطلاعات بیشتر از طریق تلگرام با من در ارتباط باشید.</p>
+      </div>
+
+      <a
+        href="https://t.me/Yoko_kkkk"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="telegram-btn"
+      >
+        <span>ارتباط در تلگرام</span>
+        <span>↗</span>
+      </a>
+    </div>
+
+    <div class="help-modal-footer">
+      ساخته‌شده برای تجربه بهتر شما ✦
+    </div>
+
+  </div>
+</div>
+  <script src="script.js"></script>
+</body>
+</html>
