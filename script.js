@@ -931,28 +931,20 @@ if (newChatBtn) {
 ===================================================== */
 
 if (mobileMenu && sidebar) {
-
   mobileMenu.addEventListener("click", () => {
-
     sidebar.classList.toggle("open");
-
   });
 
 }
-
 
 /* =====================================================
    12. HISTORY BUTTON EVENTS
 ===================================================== */
 
 if (historyBtn) {
-
   historyBtn.addEventListener("click", () => {
-
     openHistoryModal();
-
   });
-
 }
 
 if (historyClose) {
@@ -1451,15 +1443,10 @@ function openAboutModal(event) {
 
 
 function closeAboutModal() {
-
   if (!aboutModal) return;
-
   aboutModal.classList.remove("active");
-
   aboutModal.setAttribute("aria-hidden", "true");
-
   document.body.classList.remove("modal-open");
-
 }
 
 

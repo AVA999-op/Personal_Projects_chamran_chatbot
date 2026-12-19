@@ -919,10 +919,26 @@ a {
     position: absolute;
     z-index: 10;
     top: 72px;
-    right: 10px;
+    left: 10px;
     width: min(270px, calc(100% - 20px));
     min-height: 430px;
   }
+
+  /* فارسی */
+html[dir="rtl"] .sidebar {
+  left: 10px;
+  right: auto;
+}
+
+/* انگلیسی */
+html[dir="ltr"] .sidebar {
+  right: 10px;
+  left: auto;
+}
+
+.sidebar.open {
+  display: flex;
+}
 
   .sidebar.open {
     display: flex;
