@@ -935,6 +935,17 @@ if (mobileMenu && sidebar) {
     sidebar.classList.toggle("open");
   });
 
+  // Close the mobile drawer when the dimmed backdrop is clicked.
+  const layout = document.querySelector(".layout");
+  layout?.addEventListener("click", (event) => {
+    if (event.target === layout && sidebar.classList.contains("open")) {
+      sidebar.classList.remove("open");
+    }
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") sidebar.classList.remove("open");
+  });
 }
 
 /* =====================================================
